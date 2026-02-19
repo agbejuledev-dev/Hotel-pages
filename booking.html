@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking - Grand Palace Hotel</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header small-header">
+      <div class="nav-bar">
+        <div class="brand">
+          <a href="index.html">Grand Palace Hotel</a>
+        </div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="rooms.html">Rooms</a>
+          <a href="Booking.html">Booking</a>
+          <a href="Booking.html" class="nav-btn">Book Now</a>
+        </nav>
+      </div>
+
+      <div class="hero-text">
+        <h2>Book Your Stay</h2>
+      </div>
+    </header>
+
+    <main class="container booking-container">
+      <div class="booking-info">
+        <h2>Reserve Your Perfect Room</h2>
+        <p>
+          Fill in the form to reserve your room and enjoy luxury,
+          comfort, and excellent service at Grand Palace Hotel.
+        </p>
+      </div>
+
+      <form action="" class="booking-form">
+        <div>
+          <label>Full Name</label>
+          <input type="text" name="name" placeholder="Enter your full name" required>
+        </div>
+
+        <div>
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="your.email@example.com" required>
+        </div>
+
+        <div>
+          <label>Room Type</label>
+          <select name="roomType" required>
+            <option value="" disabled selected>Choose your room</option>
+            <option value="deluxe">Deluxe Room</option>
+            <option value="executive">Executive Room</option>
+            <option value="standard">Standard Room</option>
+            <option value="king">King Room</option>
+            <option value="queen">Queen Room</option>
+            <option value="presidential">Presidential Suite</option>
+            <option value="double">Double Room</option>
+            <option value="juniorSuite">Junior Suite</option>
+          </select>
+        </div>
+
+        <div class="date-row">
+          <div>
+            <label>Check-In Date</label>
+            <input type="date" name="checkIn" required>
+          </div>
+
+          <div>
+            <label>Check-Out Date</label>
+            <input type="date" name="checkOut" required>
+          </div>
+        </div>
+
+        <button type="submit">Complete Reservation</button>
+      </form>
+    </main>
+
+    <footer>&copy; 2026 Grand Palace Hotel. All Rights Reserved.</footer>
+  </body>
+</html>
